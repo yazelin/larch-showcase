@@ -336,6 +336,27 @@ function renderTags() {
   }
 }
 
+// Larch 創作者挑戰的代號是 creator-challenge-YYYY-MM，資料裡沒有正式名稱。
+// 已公布屆數的寫在 EVENT_EDITIONS；新代號不猜屆數，先顯示年月，官方公布後再補進這張表。
+const EVENT_EDITIONS = {
+  'creator-challenge-2026-08': { n: 1, note: '七日創作者挑戰' },
+  'creator-challenge-2026-09': { n: 2 },
+  'creator-challenge-2026-10': { n: 3 },
+  'creator-challenge-2026-11': { n: 4 },
+};
+function eventLabel(id) {
+  const e = EVENT_EDITIONS[id];
+  if (e) return `第 ${e.n} 屆挑戰`;
+  const m = /^creator-challenge-(\d{4})-(\d{2})$/.exec(id || '');
+  return m ? `${m[1]} 年 ${Number(m[2])} 月挑戰` : id;
+}
+function eventTitle(id) {
+  const e = EVENT_EDITIONS[id];
+  if (e) return `第 ${e.n} 屆創作者挑戰` + (e.note ? `（${e.note}）` : '');
+  const m = /^creator-challenge-(\d{4})-(\d{2})$/.exec(id || '');
+  return m ? `${m[1]} 年 ${Number(m[2])} 月創作者挑戰` : id;
+}
+
 // Filter and Sort
 function applyFiltersAndRender() {
   let filtered = allWorks.filter(w => {
@@ -424,13 +445,8 @@ function renderWorks(works) {
     // Event Badge (Clean Chinese Label)
     let eventBadge = '';
     if (w.eventId) {
-      const eventNameMap = {
-        'creator-challenge-2026-10': '第 3 屆挑戰',
-        'creator-challenge-2026-09': '第 2 屆挑戰',
-        'creator-challenge-2026-08': '七日挑戰'
-      };
-      const label = eventNameMap[w.eventId] || w.eventId;
-      eventBadge = `<span class="px-2 py-0.5 rounded-full bg-indigo-600/80 backdrop-blur-md text-[10px] font-bold text-white border border-indigo-300/30 shadow-sm">${label}</span>`;
+      const label = eventLabel(w.eventId);
+      eventBadge = `<span title="${eventTitle(w.eventId)}" class="px-2 py-0.5 rounded-full bg-indigo-600/80 backdrop-blur-md text-[10px] font-bold text-white border border-indigo-300/30 shadow-sm">${label}</span>`;
     }
 
     // Market Rank Badge
@@ -479,7 +495,7 @@ function renderWorks(works) {
             <div class="flex items-center gap-1.5 flex-wrap justify-end">
               ${eventBadge}
               ${aiBadge}
-              ${w.releaseNumber ? `<span class="px-2 py-0.5 rounded-full bg-white/20 backdrop-blur-md text-[10px] font-semibold text-white">#${w.releaseNumber} 發布</span>` : ''}
+              ${w.releaseNumber ? `<span class="px-2 py-0.5 rounded-full bg-white/20 backdrop-blur-md text-[10px] font-semibold text-white">已發佈 ${w.releaseNumber} 次</span>` : ''}
             </div>
           </div>
           
@@ -643,7 +659,7 @@ function openChapterModal(work) {
     <div class="p-3.5 rounded-2xl bg-slate-50 dark:bg-surface-950 border border-slate-100 dark:border-slate-800">
       <div class="text-[11px] font-bold text-slate-400 dark:text-slate-500 mb-2 flex items-center justify-between">
         <span>作品全標籤 (${tags.length})</span>
-        ${work.eventId ? `<span class="text-indigo-500 font-normal font-sans">活動：${work.eventId}</span>` : ''}
+        ${work.eventId ? `<span class="text-indigo-500 font-normal font-sans">活動：${eventTitle(work.eventId)}</span>` : ''}
       </div>
       <div class="flex flex-wrap gap-1.5">
         ${tags.map(t => `<span class="text-xs px-2.5 py-1 rounded-xl bg-white dark:bg-surface-900 border border-slate-200/70 dark:border-slate-700/70 text-slate-700 dark:text-slate-300 font-medium">${t}</span>`).join('')}
