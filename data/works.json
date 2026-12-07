@@ -1,28 +1,28 @@
 {
-  "updated_at": "2026-12-06T09:48:18.347742+00:00",
-  "updated_at_cst": "2026-12-06 17:48:18",
+  "updated_at": "2026-12-07T10:54:51.170437+00:00",
+  "updated_at_cst": "2026-12-07 18:54:51",
   "author": "yaze",
   "market_section_url": "https://larch.ink/market?section=games",
   "summary": {
     "total_works": 29,
-    "total_views": 37426,
-    "total_plays": 2791,
-    "total_likes": 119,
-    "total_comments": 311,
-    "total_unanswered": 3,
+    "total_views": 37926,
+    "total_plays": 2810,
+    "total_likes": 124,
+    "total_comments": 317,
+    "total_unanswered": 2,
     "total_danmaku": 19,
     "total_chapters": 103,
-    "total_nodes": 8985,
-    "market_total_games": 206,
+    "total_nodes": 8987,
+    "market_total_games": 209,
     "market_top_10_count": 4,
     "market_top_20_count": 7,
-    "market_share_percent": 14.1
+    "market_share_percent": 13.9
   },
   "delta": {
-    "views": 438,
-    "plays": 10,
-    "likes": 4,
-    "comments": 1
+    "views": 500,
+    "plays": 19,
+    "likes": 5,
+    "comments": 6
   },
   "works": [
     {
@@ -73,10 +73,10 @@
           "nodeCount": 437,
           "kind": "story",
           "coverUrl": "https://cdn.jsdelivr.net/gh/yazelin/larch-box-cat@assets-cg-a-aa54d01d15/art/web/a_draw.webp",
-          "views": 4,
-          "plays": 4,
-          "lastViewedAt": "2026-12-06T09:30:31.637Z",
-          "lastPlayedAt": "2026-12-06T09:30:31.637Z",
+          "views": 10,
+          "plays": 10,
+          "lastViewedAt": "2026-12-07T02:01:18.677Z",
+          "lastPlayedAt": "2026-12-07T02:01:18.677Z",
           "likes": 0,
           "liked": false,
           "comments": 0,
@@ -84,14 +84,14 @@
           "followed": false
         }
       ],
-      "views": 34,
-      "plays": 5,
-      "lastViewedAt": "2026-12-06T09:45:43.695Z",
-      "lastPlayedAt": "2026-12-06T09:35:14.424Z",
-      "likes": 3,
-      "comments": 1,
+      "views": 130,
+      "plays": 15,
+      "lastViewedAt": "2026-12-07T10:40:46.120Z",
+      "lastPlayedAt": "2026-12-07T10:26:22.360Z",
+      "likes": 7,
+      "comments": 7,
       "danmaku": 0,
-      "unanswered": 1,
+      "unanswered": 0,
       "playUrl": "https://larch.ink/play/market/db9de0c0-42f2-4100-8924-ee0490468640",
       "workUrl": "https://larch.ink/work/db9de0c0-42f2-4100-8924-ee0490468640",
       "authorUrl": "https://larch.ink/work/db9de0c0-42f2-4100-8924-ee0490468640",
@@ -395,9 +395,9 @@
           "followed": false
         }
       ],
-      "views": 1045,
+      "views": 1063,
       "plays": 88,
-      "lastViewedAt": "2026-12-06T08:00:56.002Z",
+      "lastViewedAt": "2026-12-07T10:26:45.818Z",
       "lastPlayedAt": "2026-12-04T22:27:30.947Z",
       "likes": 7,
       "comments": 44,
@@ -407,7 +407,7 @@
       "workUrl": "https://larch.ink/work/chayu",
       "authorUrl": "https://larch.ink/@yaze/chayu",
       "marketUrl": "https://larch.ink/market?section=games&game=66dcf6a2-13be-460b-9648-8482a8df085e",
-      "marketRank": 46,
+      "marketRank": 45,
       "authorAvatar": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/avatars/4b51ee0e-5334-5f5b-bcd4-1d798536267a/1794311371931_________________________.png",
       "format": null,
       "marketNodeCount": 1299
@@ -471,9 +471,9 @@
           "followed": false
         }
       ],
-      "views": 1320,
+      "views": 1329,
       "plays": 129,
-      "lastViewedAt": "2026-12-06T08:00:26.312Z",
+      "lastViewedAt": "2026-12-07T10:26:56.156Z",
       "lastPlayedAt": "2026-12-05T14:01:41.485Z",
       "likes": 4,
       "comments": 15,
@@ -502,7 +502,7 @@
       ],
       "projectId": "project-cf6836cd-bf7d-4315-8480-74fc9a82bd06",
       "publishedAt": "2026-11-05T03:04:54.654Z",
-      "updatedAt": "2026-12-05T23:17:59.764Z",
+      "updatedAt": "2026-12-06T21:28:01.031Z",
       "visibility": "public",
       "remixable": false,
       "screenshots": [
@@ -516,8 +516,8 @@
       "aiDisclosure": {
         "mode": "heavy"
       },
-      "version": "v26.12.05",
-      "releaseNumber": 36,
+      "version": "v26.12.06",
+      "releaseNumber": 37,
       "authorHandle": "yaze",
       "chapterMode": "split",
       "publishedBoardIds": [
@@ -531,10 +531,10 @@
           "name": "主線故事",
           "nodeCount": 1,
           "kind": "story",
-          "views": 30,
-          "plays": 32,
-          "lastViewedAt": "2026-12-03T11:37:11.877Z",
-          "lastPlayedAt": "2026-12-03T11:37:11.877Z",
+          "views": 31,
+          "plays": 33,
+          "lastViewedAt": "2026-12-07T02:16:08.059Z",
+          "lastPlayedAt": "2026-12-07T02:16:08.059Z",
           "likes": 0,
           "liked": false,
           "comments": 0,
@@ -542,10 +542,10 @@
           "followed": false
         }
       ],
-      "views": 3080,
-      "plays": 66,
-      "lastViewedAt": "2026-12-06T09:45:48.270Z",
-      "lastPlayedAt": "2026-12-03T11:37:11.877Z",
+      "views": 3170,
+      "plays": 68,
+      "lastViewedAt": "2026-12-07T10:26:19.971Z",
+      "lastPlayedAt": "2026-12-07T07:30:20.407Z",
       "likes": 6,
       "comments": 0,
       "danmaku": 1,
@@ -759,9 +759,9 @@
           "followed": false
         }
       ],
-      "views": 339,
+      "views": 342,
       "plays": 12,
-      "lastViewedAt": "2026-12-06T03:21:31.294Z",
+      "lastViewedAt": "2026-12-07T10:49:42.262Z",
       "lastPlayedAt": "2026-11-17T10:26:52.798Z",
       "likes": 1,
       "comments": 0,
@@ -851,9 +851,9 @@
           "followed": false
         }
       ],
-      "views": 515,
+      "views": 523,
       "plays": 28,
-      "lastViewedAt": "2026-12-06T03:10:06.839Z",
+      "lastViewedAt": "2026-12-07T10:26:56.156Z",
       "lastPlayedAt": "2026-11-25T08:44:10.024Z",
       "likes": 4,
       "comments": 14,
@@ -863,7 +863,7 @@
       "workUrl": "https://larch.ink/work/184feb89-43e1-4a25-a237-8aa468e478f4",
       "authorUrl": "https://larch.ink/work/184feb89-43e1-4a25-a237-8aa468e478f4",
       "marketUrl": "https://larch.ink/market?section=games&game=184feb89-43e1-4a25-a237-8aa468e478f4",
-      "marketRank": 116,
+      "marketRank": 117,
       "authorAvatar": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/avatars/4b51ee0e-5334-5f5b-bcd4-1d798536267a/1794311371931_________________________.png",
       "format": null,
       "marketNodeCount": 30
@@ -881,15 +881,15 @@
       ],
       "projectId": "project-babbcfc0-ca63-40f2-9b67-83d2cb3ba153",
       "publishedAt": "2026-11-03T04:45:49.981Z",
-      "updatedAt": "2026-12-05T21:33:24.373Z",
+      "updatedAt": "2026-12-07T07:55:51.077Z",
       "visibility": "public",
       "remixable": false,
       "screenshots": [],
       "aiDisclosure": {
         "mode": "heavy"
       },
-      "version": "v26.12.06",
-      "releaseNumber": 30,
+      "version": "v26.12.07",
+      "releaseNumber": 31,
       "authorHandle": "yaze",
       "chapterMode": "combined",
       "publishedBoardIds": [
@@ -998,8 +998,8 @@
         {
           "id": "m-2026-12",
           "name": "2026 年 12 月",
-          "description": "sync:de962591d02bfad1e9618d09d72616e1d8fc4dbf",
-          "nodeCount": 7,
+          "description": "sync:18c2bcef49a6f704bb252342b98dd525a16ce714",
+          "nodeCount": 8,
           "kind": "story",
           "coverUrl": "https://yazelin.github.io/yori-growth-log/larch/bg/2026-12-01-1-p1.webp",
           "views": 0,
@@ -1011,9 +1011,9 @@
           "followed": false
         }
       ],
-      "views": 2789,
+      "views": 2857,
       "plays": 55,
-      "lastViewedAt": "2026-12-06T09:45:48.270Z",
+      "lastViewedAt": "2026-12-07T10:40:43.403Z",
       "lastPlayedAt": "2026-12-06T09:26:55.735Z",
       "likes": 2,
       "comments": 0,
@@ -1023,10 +1023,10 @@
       "workUrl": "https://larch.ink/work/26a2d0f4-cffe-44f3-a321-7801a45f4759",
       "authorUrl": "https://larch.ink/work/26a2d0f4-cffe-44f3-a321-7801a45f4759",
       "marketUrl": "https://larch.ink/market?section=games&game=26a2d0f4-cffe-44f3-a321-7801a45f4759",
-      "marketRank": 6,
+      "marketRank": 5,
       "authorAvatar": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/avatars/4b51ee0e-5334-5f5b-bcd4-1d798536267a/1794311371931_________________________.png",
       "format": null,
-      "marketNodeCount": 142
+      "marketNodeCount": 143
     },
     {
       "id": "1074fd06-fda7-40c2-8c08-f432abf990b5",
@@ -1040,15 +1040,15 @@
       ],
       "projectId": "project-07823dab-10b9-48a4-8bdf-70f05c451276",
       "publishedAt": "2026-10-30T04:59:39.933Z",
-      "updatedAt": "2026-12-05T21:54:20.702Z",
+      "updatedAt": "2026-12-06T21:52:40.982Z",
       "visibility": "public",
       "remixable": false,
       "screenshots": [],
       "aiDisclosure": {
         "mode": "heavy"
       },
-      "version": "v26.12.06",
-      "releaseNumber": 39,
+      "version": "v26.12.07",
+      "releaseNumber": 40,
       "authorHandle": "yaze",
       "chapterMode": "combined",
       "publishedBoardIds": [
@@ -1068,10 +1068,10 @@
           "description": "sync:7fb59c23cb368afd866dc1b6f9147ccf362fb480",
           "nodeCount": 1,
           "kind": "story",
-          "views": 112,
-          "plays": 127,
-          "lastViewedAt": "2026-12-06T05:23:04.383Z",
-          "lastPlayedAt": "2026-12-06T05:23:04.383Z",
+          "views": 115,
+          "plays": 130,
+          "lastViewedAt": "2026-12-07T06:50:47.118Z",
+          "lastPlayedAt": "2026-12-07T06:50:47.118Z",
           "likes": 0,
           "liked": false,
           "comments": 0,
@@ -1141,8 +1141,8 @@
         {
           "id": "m-2026-12",
           "name": "2026 年 12 月",
-          "description": "sync:a20bfb3f80bd0860a9445b5f7a9a125876db7986",
-          "nodeCount": 7,
+          "description": "sync:dd2789962393f999c978b6171f7413fdde520fcd",
+          "nodeCount": 8,
           "kind": "story",
           "coverUrl": "https://yazelin.github.io/ai-brain-site/larch/bg/2026-12-01-1.webp",
           "views": 0,
@@ -1154,11 +1154,11 @@
           "followed": false
         }
       ],
-      "views": 3566,
-      "plays": 232,
-      "lastViewedAt": "2026-12-06T09:45:48.270Z",
-      "lastPlayedAt": "2026-12-06T07:36:09.978Z",
-      "likes": 7,
+      "views": 3655,
+      "plays": 235,
+      "lastViewedAt": "2026-12-07T10:26:19.971Z",
+      "lastPlayedAt": "2026-12-07T06:50:47.118Z",
+      "likes": 8,
       "comments": 11,
       "danmaku": 1,
       "unanswered": 0,
@@ -1169,7 +1169,7 @@
       "marketRank": 2,
       "authorAvatar": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/avatars/4b51ee0e-5334-5f5b-bcd4-1d798536267a/1794311371931_________________________.png",
       "format": null,
-      "marketNodeCount": 136
+      "marketNodeCount": 137
     },
     {
       "id": "26ba689c-0fd2-4f6f-808c-67a1a4e2a988",
@@ -1224,9 +1224,9 @@
           "followed": false
         }
       ],
-      "views": 988,
+      "views": 990,
       "plays": 56,
-      "lastViewedAt": "2026-12-06T03:21:56.849Z",
+      "lastViewedAt": "2026-12-06T16:31:19.543Z",
       "lastPlayedAt": "2026-11-16T15:12:08.208Z",
       "likes": 6,
       "comments": 9,
@@ -1236,7 +1236,7 @@
       "workUrl": "https://larch.ink/work/26ba689c-0fd2-4f6f-808c-67a1a4e2a988",
       "authorUrl": "https://larch.ink/work/26ba689c-0fd2-4f6f-808c-67a1a4e2a988",
       "marketUrl": "https://larch.ink/market?section=games&game=26ba689c-0fd2-4f6f-808c-67a1a4e2a988",
-      "marketRank": 48,
+      "marketRank": 49,
       "authorAvatar": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/avatars/4b51ee0e-5334-5f5b-bcd4-1d798536267a/1794311371931_________________________.png",
       "format": null,
       "marketNodeCount": 26
@@ -1350,9 +1350,9 @@
           "followed": false
         }
       ],
-      "views": 1082,
+      "views": 1088,
       "plays": 65,
-      "lastViewedAt": "2026-12-06T03:21:42.112Z",
+      "lastViewedAt": "2026-12-07T06:53:41.349Z",
       "lastPlayedAt": "2026-11-18T03:55:48.257Z",
       "likes": 4,
       "comments": 6,
@@ -1362,7 +1362,7 @@
       "workUrl": "https://larch.ink/work/99ad6935-1c3f-4d4e-9ad5-ed054ff3baf7",
       "authorUrl": "https://larch.ink/work/99ad6935-1c3f-4d4e-9ad5-ed054ff3baf7",
       "marketUrl": "https://larch.ink/market?section=games&game=99ad6935-1c3f-4d4e-9ad5-ed054ff3baf7",
-      "marketRank": 42,
+      "marketRank": 43,
       "authorAvatar": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/avatars/4b51ee0e-5334-5f5b-bcd4-1d798536267a/1794311371931_________________________.png",
       "format": null,
       "marketNodeCount": 1006
@@ -1443,9 +1443,9 @@
           "followed": false
         }
       ],
-      "views": 1485,
+      "views": 1489,
       "plays": 167,
-      "lastViewedAt": "2026-12-06T03:21:52.093Z",
+      "lastViewedAt": "2026-12-07T06:53:53.139Z",
       "lastPlayedAt": "2026-12-04T07:36:44.642Z",
       "likes": 5,
       "comments": 20,
@@ -1518,9 +1518,9 @@
           "followed": false
         }
       ],
-      "views": 1253,
+      "views": 1258,
       "plays": 57,
-      "lastViewedAt": "2026-12-06T07:12:04.091Z",
+      "lastViewedAt": "2026-12-07T10:49:45.220Z",
       "lastPlayedAt": "2026-11-28T06:36:52.883Z",
       "likes": 3,
       "comments": 5,
@@ -1585,9 +1585,9 @@
           "followed": false
         }
       ],
-      "views": 459,
+      "views": 462,
       "plays": 64,
-      "lastViewedAt": "2026-12-06T02:01:12.237Z",
+      "lastViewedAt": "2026-12-06T19:53:28.627Z",
       "lastPlayedAt": "2026-11-22T13:09:26.200Z",
       "likes": 2,
       "comments": 15,
@@ -1678,9 +1678,9 @@
           "followed": false
         }
       ],
-      "views": 1421,
+      "views": 1427,
       "plays": 66,
-      "lastViewedAt": "2026-12-06T03:21:37.023Z",
+      "lastViewedAt": "2026-12-07T10:49:44.340Z",
       "lastPlayedAt": "2026-11-28T20:48:11.990Z",
       "likes": 4,
       "comments": 19,
@@ -1740,10 +1740,10 @@
           "nodeCount": 122,
           "kind": "story",
           "coverUrl": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/project-e35e734b-478d-458b-9221-294f81398b59/1790943536430_boss_poster_sanying_v2.webp",
-          "views": 24,
-          "plays": 24,
-          "lastViewedAt": "2026-11-27T07:48:00.951Z",
-          "lastPlayedAt": "2026-11-27T07:48:00.951Z",
+          "views": 25,
+          "plays": 25,
+          "lastViewedAt": "2026-12-06T19:46:34.366Z",
+          "lastPlayedAt": "2026-12-06T19:46:34.366Z",
           "likes": 0,
           "liked": false,
           "comments": 0,
@@ -1751,10 +1751,10 @@
           "followed": false
         }
       ],
-      "views": 926,
-      "plays": 53,
-      "lastViewedAt": "2026-12-06T02:01:12.237Z",
-      "lastPlayedAt": "2026-11-27T07:48:00.951Z",
+      "views": 930,
+      "plays": 54,
+      "lastViewedAt": "2026-12-07T06:53:53.139Z",
+      "lastPlayedAt": "2026-12-06T19:46:34.366Z",
       "likes": 4,
       "comments": 12,
       "danmaku": 0,
@@ -1926,9 +1926,9 @@
           "followed": false
         }
       ],
-      "views": 1285,
+      "views": 1287,
       "plays": 85,
-      "lastViewedAt": "2026-12-06T03:21:31.294Z",
+      "lastViewedAt": "2026-12-07T10:49:42.262Z",
       "lastPlayedAt": "2026-12-02T12:39:21.504Z",
       "likes": 3,
       "comments": 8,
@@ -2103,9 +2103,9 @@
           "followed": false
         }
       ],
-      "views": 1459,
+      "views": 1461,
       "plays": 140,
-      "lastViewedAt": "2026-12-06T03:21:34.518Z",
+      "lastViewedAt": "2026-12-07T10:49:43.673Z",
       "lastPlayedAt": "2026-12-03T09:44:15.443Z",
       "likes": 4,
       "comments": 31,
@@ -2168,9 +2168,9 @@
           "followed": false
         }
       ],
-      "views": 547,
+      "views": 549,
       "plays": 38,
-      "lastViewedAt": "2026-12-06T02:01:06.320Z",
+      "lastViewedAt": "2026-12-06T16:28:12.947Z",
       "lastPlayedAt": "2026-11-12T10:02:54.343Z",
       "likes": 3,
       "comments": 5,
@@ -2180,7 +2180,7 @@
       "workUrl": "https://larch.ink/work/7a38860b-2864-4676-9a4e-cf464e7c03fe",
       "authorUrl": "https://larch.ink/work/7a38860b-2864-4676-9a4e-cf464e7c03fe",
       "marketUrl": "https://larch.ink/market?section=games&game=7a38860b-2864-4676-9a4e-cf464e7c03fe",
-      "marketRank": 106,
+      "marketRank": 107,
       "authorAvatar": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/avatars/4b51ee0e-5334-5f5b-bcd4-1d798536267a/1794311371931_________________________.png",
       "format": null,
       "marketNodeCount": 14
@@ -2274,9 +2274,9 @@
           "followed": false
         }
       ],
-      "views": 2075,
+      "views": 2079,
       "plays": 147,
-      "lastViewedAt": "2026-12-06T03:21:23.418Z",
+      "lastViewedAt": "2026-12-07T10:43:24.797Z",
       "lastPlayedAt": "2026-12-02T17:58:21.450Z",
       "likes": 7,
       "comments": 17,
@@ -2367,9 +2367,9 @@
           "followed": false
         }
       ],
-      "views": 1413,
+      "views": 1420,
       "plays": 47,
-      "lastViewedAt": "2026-12-06T03:13:48.615Z",
+      "lastViewedAt": "2026-12-07T10:26:56.156Z",
       "lastPlayedAt": "2026-12-01T07:22:19.429Z",
       "likes": 2,
       "comments": 0,
@@ -2444,9 +2444,9 @@
           "followed": false
         }
       ],
-      "views": 1075,
+      "views": 1094,
       "plays": 40,
-      "lastViewedAt": "2026-12-06T07:12:22.050Z",
+      "lastViewedAt": "2026-12-07T10:26:44.576Z",
       "lastPlayedAt": "2026-12-06T06:12:59.877Z",
       "likes": 4,
       "comments": 0,
@@ -2456,7 +2456,7 @@
       "workUrl": "https://larch.ink/work/55eee50f-bddc-4dd1-bad2-43eeec1c4168",
       "authorUrl": "https://larch.ink/work/55eee50f-bddc-4dd1-bad2-43eeec1c4168",
       "marketUrl": "https://larch.ink/market?section=games&game=55eee50f-bddc-4dd1-bad2-43eeec1c4168",
-      "marketRank": 43,
+      "marketRank": 42,
       "authorAvatar": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/avatars/4b51ee0e-5334-5f5b-bcd4-1d798536267a/1794311371931_________________________.png",
       "format": null,
       "marketNodeCount": 36
@@ -2537,9 +2537,9 @@
           "followed": false
         }
       ],
-      "views": 1333,
+      "views": 1338,
       "plays": 52,
-      "lastViewedAt": "2026-12-06T03:13:54.202Z",
+      "lastViewedAt": "2026-12-07T10:27:00.284Z",
       "lastPlayedAt": "2026-11-21T15:39:33.914Z",
       "likes": 2,
       "comments": 12,
@@ -2719,9 +2719,9 @@
           "followed": false
         }
       ],
-      "views": 680,
+      "views": 682,
       "plays": 63,
-      "lastViewedAt": "2026-12-06T02:01:12.237Z",
+      "lastViewedAt": "2026-12-06T16:29:16.848Z",
       "lastPlayedAt": "2026-11-17T14:27:43.793Z",
       "likes": 1,
       "comments": 0,
@@ -2803,10 +2803,10 @@
           "followed": false
         }
       ],
-      "views": 1095,
-      "plays": 91,
-      "lastViewedAt": "2026-12-06T02:01:09.428Z",
-      "lastPlayedAt": "2026-12-04T11:34:43.260Z",
+      "views": 1107,
+      "plays": 92,
+      "lastViewedAt": "2026-12-07T06:50:21.148Z",
+      "lastPlayedAt": "2026-12-06T16:11:39.781Z",
       "likes": 4,
       "comments": 5,
       "danmaku": 2,
@@ -2815,7 +2815,7 @@
       "workUrl": "https://larch.ink/work/b3892584-79fc-4c2a-97a2-7394b3df149e",
       "authorUrl": "https://larch.ink/work/b3892584-79fc-4c2a-97a2-7394b3df149e",
       "marketUrl": "https://larch.ink/market?section=games&game=b3892584-79fc-4c2a-97a2-7394b3df149e",
-      "marketRank": 41,
+      "marketRank": 40,
       "authorAvatar": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/avatars/4b51ee0e-5334-5f5b-bcd4-1d798536267a/1794311371931_________________________.png",
       "format": null,
       "marketNodeCount": 93
@@ -2868,9 +2868,9 @@
           "followed": false
         }
       ],
-      "views": 442,
+      "views": 444,
       "plays": 43,
-      "lastViewedAt": "2026-12-06T02:01:04.023Z",
+      "lastViewedAt": "2026-12-06T16:27:37.583Z",
       "lastPlayedAt": "2026-11-24T07:22:25.112Z",
       "likes": 6,
       "comments": 5,
@@ -2880,7 +2880,7 @@
       "workUrl": "https://larch.ink/work/174eab77-c1cb-4d0c-b66c-4f1734317946",
       "authorUrl": "https://larch.ink/work/174eab77-c1cb-4d0c-b66c-4f1734317946",
       "marketUrl": "https://larch.ink/market?section=games&game=174eab77-c1cb-4d0c-b66c-4f1734317946",
-      "marketRank": 146,
+      "marketRank": 148,
       "authorAvatar": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/avatars/4b51ee0e-5334-5f5b-bcd4-1d798536267a/1794311371931_________________________.png",
       "format": null,
       "marketNodeCount": 48
@@ -2934,9 +2934,9 @@
           "followed": false
         }
       ],
-      "views": 854,
+      "views": 858,
       "plays": 50,
-      "lastViewedAt": "2026-12-06T03:21:27.577Z",
+      "lastViewedAt": "2026-12-07T10:43:25.487Z",
       "lastPlayedAt": "2026-11-24T13:14:09.164Z",
       "likes": 4,
       "comments": 3,
@@ -3000,9 +3000,9 @@
           "followed": false
         }
       ],
-      "views": 550,
+      "views": 553,
       "plays": 71,
-      "lastViewedAt": "2026-12-06T02:01:04.023Z",
+      "lastViewedAt": "2026-12-07T04:46:59.389Z",
       "lastPlayedAt": "2026-11-14T05:38:56.311Z",
       "likes": 5,
       "comments": 8,
@@ -3012,7 +3012,7 @@
       "workUrl": "https://larch.ink/work/glitch-phone",
       "authorUrl": "https://larch.ink/@yaze/glitch-phone",
       "marketUrl": "https://larch.ink/market?section=games&game=1c011641-e9c0-4559-977a-034f94039ce9",
-      "marketRank": 105,
+      "marketRank": 106,
       "authorAvatar": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/avatars/4b51ee0e-5334-5f5b-bcd4-1d798536267a/1794311371931_________________________.png",
       "format": null,
       "marketNodeCount": 9
@@ -3074,9 +3074,9 @@
           "followed": false
         }
       ],
-      "views": 1497,
+      "views": 1500,
       "plays": 251,
-      "lastViewedAt": "2026-12-06T02:01:12.237Z",
+      "lastViewedAt": "2026-12-07T04:45:33.350Z",
       "lastPlayedAt": "2026-11-29T04:37:34.452Z",
       "likes": 5,
       "comments": 7,
@@ -3263,10 +3263,10 @@
           "followed": false
         }
       ],
-      "views": 2819,
-      "plays": 530,
-      "lastViewedAt": "2026-12-06T09:29:55.264Z",
-      "lastPlayedAt": "2026-12-05T01:35:34.122Z",
+      "views": 2841,
+      "plays": 532,
+      "lastViewedAt": "2026-12-07T10:43:24.797Z",
+      "lastPlayedAt": "2026-12-06T16:13:48.008Z",
       "likes": 7,
       "comments": 39,
       "danmaku": 0,
@@ -3275,7 +3275,7 @@
       "workUrl": "https://larch.ink/work/glitch",
       "authorUrl": "https://larch.ink/@yaze/glitch",
       "marketUrl": "https://larch.ink/market?section=games&game=a2a10427-7326-4a86-b806-c2476fc1c22a",
-      "marketRank": 5,
+      "marketRank": 6,
       "authorAvatar": "https://pub-4b20b43f5acf4dfaa3f6ab842daa51cf.r2.dev/2d3b0242-9a6d-4051-9825-46aa4efd064a/larch/avatars/4b51ee0e-5334-5f5b-bcd4-1d798536267a/1794311371931_________________________.png",
       "format": null,
       "marketNodeCount": 137
@@ -3285,7 +3285,7 @@
     {
       "url": "https://larch.ink/play/market/db9de0c0-42f2-4100-8924-ee0490468640",
       "status": 200,
-      "latency_ms": 277,
+      "latency_ms": 449,
       "success": true,
       "error": null,
       "title": "第一個上車的是我",
@@ -3294,7 +3294,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=db9de0c0-42f2-4100-8924-ee0490468640",
       "status": 200,
-      "latency_ms": 468,
+      "latency_ms": 602,
       "success": true,
       "error": null,
       "title": "第一個上車的是我",
@@ -3303,7 +3303,7 @@
     {
       "url": "https://larch.ink/play/market/yaze/chayu",
       "status": 200,
-      "latency_ms": 852,
+      "latency_ms": 2136,
       "success": true,
       "error": null,
       "title": "我和三個 AI 的試戀期，倒數 30 天？！",
@@ -3312,7 +3312,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=66dcf6a2-13be-460b-9648-8482a8df085e",
       "status": 200,
-      "latency_ms": 436,
+      "latency_ms": 601,
       "success": true,
       "error": null,
       "title": "我和三個 AI 的試戀期，倒數 30 天？！",
@@ -3321,7 +3321,7 @@
     {
       "url": "https://larch.ink/play/market/12cc23dc-9e1b-428b-9067-0c79d3d32071",
       "status": 200,
-      "latency_ms": 265,
+      "latency_ms": 313,
       "success": true,
       "error": null,
       "title": "轉生成寶箱怪的我",
@@ -3330,7 +3330,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=12cc23dc-9e1b-428b-9067-0c79d3d32071",
       "status": 200,
-      "latency_ms": 495,
+      "latency_ms": 569,
       "success": true,
       "error": null,
       "title": "轉生成寶箱怪的我",
@@ -3339,7 +3339,7 @@
     {
       "url": "https://larch.ink/play/market/f82f135a-5da0-4d2f-babb-be6478968b7e",
       "status": 200,
-      "latency_ms": 236,
+      "latency_ms": 256,
       "success": true,
       "error": null,
       "title": "卯時",
@@ -3348,7 +3348,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=f82f135a-5da0-4d2f-babb-be6478968b7e",
       "status": 200,
-      "latency_ms": 445,
+      "latency_ms": 553,
       "success": true,
       "error": null,
       "title": "卯時",
@@ -3357,7 +3357,7 @@
     {
       "url": "https://larch.ink/play/market/f1c25453-da7a-4271-bcc8-49be86ca8f73",
       "status": 200,
-      "latency_ms": 635,
+      "latency_ms": 1017,
       "success": true,
       "error": null,
       "title": "仙泉．香布纏．續：純劇情版",
@@ -3366,7 +3366,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=f1c25453-da7a-4271-bcc8-49be86ca8f73",
       "status": 200,
-      "latency_ms": 444,
+      "latency_ms": 557,
       "success": true,
       "error": null,
       "title": "仙泉．香布纏．續：純劇情版",
@@ -3375,7 +3375,7 @@
     {
       "url": "https://larch.ink/play/market/184feb89-43e1-4a25-a237-8aa468e478f4",
       "status": 200,
-      "latency_ms": 254,
+      "latency_ms": 256,
       "success": true,
       "error": null,
       "title": "交棒總在終點後",
@@ -3384,7 +3384,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=184feb89-43e1-4a25-a237-8aa468e478f4",
       "status": 200,
-      "latency_ms": 442,
+      "latency_ms": 529,
       "success": true,
       "error": null,
       "title": "交棒總在終點後",
@@ -3393,7 +3393,7 @@
     {
       "url": "https://larch.ink/play/market/26a2d0f4-cffe-44f3-a321-7801a45f4759",
       "status": 200,
-      "latency_ms": 312,
+      "latency_ms": 410,
       "success": true,
       "error": null,
       "title": "優理的圖文日記",
@@ -3402,7 +3402,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=26a2d0f4-cffe-44f3-a321-7801a45f4759",
       "status": 200,
-      "latency_ms": 446,
+      "latency_ms": 547,
       "success": true,
       "error": null,
       "title": "優理的圖文日記",
@@ -3411,7 +3411,7 @@
     {
       "url": "https://larch.ink/play/market/1074fd06-fda7-40c2-8c08-f432abf990b5",
       "status": 200,
-      "latency_ms": 246,
+      "latency_ms": 340,
       "success": true,
       "error": null,
       "title": "格莉奇日記",
@@ -3420,7 +3420,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=1074fd06-fda7-40c2-8c08-f432abf990b5",
       "status": 200,
-      "latency_ms": 426,
+      "latency_ms": 570,
       "success": true,
       "error": null,
       "title": "格莉奇日記",
@@ -3429,7 +3429,7 @@
     {
       "url": "https://larch.ink/play/market/26ba689c-0fd2-4f6f-808c-67a1a4e2a988",
       "status": 200,
-      "latency_ms": 291,
+      "latency_ms": 345,
       "success": true,
       "error": null,
       "title": "非軍事區（The Demilitarized Zone）",
@@ -3438,7 +3438,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=26ba689c-0fd2-4f6f-808c-67a1a4e2a988",
       "status": 200,
-      "latency_ms": 443,
+      "latency_ms": 479,
       "success": true,
       "error": null,
       "title": "非軍事區（The Demilitarized Zone）",
@@ -3447,7 +3447,7 @@
     {
       "url": "https://larch.ink/play/market/99ad6935-1c3f-4d4e-9ad5-ed054ff3baf7",
       "status": 200,
-      "latency_ms": 6959,
+      "latency_ms": 11495,
       "success": true,
       "error": null,
       "title": "仙泉．香布纏．續",
@@ -3456,7 +3456,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=99ad6935-1c3f-4d4e-9ad5-ed054ff3baf7",
       "status": 200,
-      "latency_ms": 502,
+      "latency_ms": 1209,
       "success": true,
       "error": null,
       "title": "仙泉．香布纏．續",
@@ -3465,7 +3465,7 @@
     {
       "url": "https://larch.ink/play/market/yaze/11-minutes",
       "status": 200,
-      "latency_ms": 274,
+      "latency_ms": 610,
       "success": true,
       "error": null,
       "title": "十一分鐘",
@@ -3474,7 +3474,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=84724c70-a48b-4174-b7db-45c0f9c39c8e",
       "status": 200,
-      "latency_ms": 470,
+      "latency_ms": 1092,
       "success": true,
       "error": null,
       "title": "十一分鐘",
@@ -3483,7 +3483,7 @@
     {
       "url": "https://larch.ink/play/market/yaze/prince-hime",
       "status": 200,
-      "latency_ms": 219,
+      "latency_ms": 896,
       "success": true,
       "error": null,
       "title": "王子姬 Prince Hime",
@@ -3492,7 +3492,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=ff5c80f5-bfb4-4b57-93ac-2d0add057635",
       "status": 200,
-      "latency_ms": 491,
+      "latency_ms": 500,
       "success": true,
       "error": null,
       "title": "王子姬 Prince Hime",
@@ -3501,7 +3501,7 @@
     {
       "url": "https://larch.ink/play/market/yaze/guogurenzhuang",
       "status": 200,
-      "latency_ms": 256,
+      "latency_ms": 286,
       "success": true,
       "error": null,
       "title": "唐詩小旅行：過故人莊",
@@ -3510,7 +3510,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=75bb2a1e-f6fe-4869-a977-4c08516761c2",
       "status": 200,
-      "latency_ms": 427,
+      "latency_ms": 472,
       "success": true,
       "error": null,
       "title": "唐詩小旅行：過故人莊",
@@ -3519,7 +3519,7 @@
     {
       "url": "https://larch.ink/play/market/yaze/start-line",
       "status": 200,
-      "latency_ms": 263,
+      "latency_ms": 308,
       "success": true,
       "error": null,
       "title": "起跑總在開始前",
@@ -3528,7 +3528,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=7bd0c3ed-7e72-476c-8d17-d4d0ed310bae",
       "status": 200,
-      "latency_ms": 471,
+      "latency_ms": 486,
       "success": true,
       "error": null,
       "title": "起跑總在開始前",
@@ -3537,7 +3537,7 @@
     {
       "url": "https://larch.ink/play/market/74fc7b5a-22ff-42e3-980b-5bdd3701bfff",
       "status": 200,
-      "latency_ms": 257,
+      "latency_ms": 301,
       "success": true,
       "error": null,
       "title": "仙泉·香布纏．無雙",
@@ -3546,7 +3546,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=74fc7b5a-22ff-42e3-980b-5bdd3701bfff",
       "status": 200,
-      "latency_ms": 588,
+      "latency_ms": 517,
       "success": true,
       "error": null,
       "title": "仙泉·香布纏．無雙",
@@ -3555,7 +3555,7 @@
     {
       "url": "https://larch.ink/play/market/35e85c22-e262-4ad2-93ca-759f6d8c51f8",
       "status": 200,
-      "latency_ms": 290,
+      "latency_ms": 315,
       "success": true,
       "error": null,
       "title": "洛泉．袁真跡",
@@ -3564,7 +3564,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=35e85c22-e262-4ad2-93ca-759f6d8c51f8",
       "status": 200,
-      "latency_ms": 461,
+      "latency_ms": 540,
       "success": true,
       "error": null,
       "title": "洛泉．袁真跡",
@@ -3573,7 +3573,7 @@
     {
       "url": "https://larch.ink/play/market/yaze/xiangbuchan",
       "status": 200,
-      "latency_ms": 235,
+      "latency_ms": 317,
       "success": true,
       "error": null,
       "title": "仙泉．香布纏",
@@ -3582,7 +3582,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=458c5e49-9746-41a9-b0a3-5eae2fb8d584",
       "status": 200,
-      "latency_ms": 428,
+      "latency_ms": 483,
       "success": true,
       "error": null,
       "title": "仙泉．香布纏",
@@ -3591,7 +3591,7 @@
     {
       "url": "https://larch.ink/play/market/7a38860b-2864-4676-9a4e-cf464e7c03fe",
       "status": 200,
-      "latency_ms": 212,
+      "latency_ms": 235,
       "success": true,
       "error": null,
       "title": "小遊戲集合・示範",
@@ -3600,7 +3600,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=7a38860b-2864-4676-9a4e-cf464e7c03fe",
       "status": 200,
-      "latency_ms": 444,
+      "latency_ms": 559,
       "success": true,
       "error": null,
       "title": "小遊戲集合・示範",
@@ -3609,7 +3609,7 @@
     {
       "url": "https://larch.ink/play/market/yaze/glitch-inv",
       "status": 200,
-      "latency_ms": 511,
+      "latency_ms": 658,
       "success": true,
       "error": null,
       "title": "格莉奇與黑洞先生・調查篇",
@@ -3618,7 +3618,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=15cf12d3-1ad8-458b-91f6-1ed37136e811",
       "status": 200,
-      "latency_ms": 424,
+      "latency_ms": 556,
       "success": true,
       "error": null,
       "title": "格莉奇與黑洞先生・調查篇",
@@ -3627,7 +3627,7 @@
     {
       "url": "https://larch.ink/play/market/123c83af-0788-4fe5-9cae-ea336d217c3c",
       "status": 200,
-      "latency_ms": 314,
+      "latency_ms": 304,
       "success": true,
       "error": null,
       "title": "晚霞",
@@ -3636,7 +3636,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=123c83af-0788-4fe5-9cae-ea336d217c3c",
       "status": 200,
-      "latency_ms": 463,
+      "latency_ms": 491,
       "success": true,
       "error": null,
       "title": "晚霞",
@@ -3645,7 +3645,7 @@
     {
       "url": "https://larch.ink/play/market/55eee50f-bddc-4dd1-bad2-43eeec1c4168",
       "status": 200,
-      "latency_ms": 226,
+      "latency_ms": 283,
       "success": true,
       "error": null,
       "title": "淡藍與草木灰綠的雨幕",
@@ -3654,7 +3654,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=55eee50f-bddc-4dd1-bad2-43eeec1c4168",
       "status": 200,
-      "latency_ms": 651,
+      "latency_ms": 567,
       "success": true,
       "error": null,
       "title": "淡藍與草木灰綠的雨幕",
@@ -3663,7 +3663,7 @@
     {
       "url": "https://larch.ink/play/market/18d113a5-8a47-4ebf-a3ab-9e5b0751766e",
       "status": 200,
-      "latency_ms": 237,
+      "latency_ms": 365,
       "success": true,
       "error": null,
       "title": "餘燼",
@@ -3672,7 +3672,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=18d113a5-8a47-4ebf-a3ab-9e5b0751766e",
       "status": 200,
-      "latency_ms": 447,
+      "latency_ms": 517,
       "success": true,
       "error": null,
       "title": "餘燼",
@@ -3681,7 +3681,7 @@
     {
       "url": "https://larch.ink/play/market/53c30eb6-bc5b-48bc-a5a7-a35f5da9ec6e",
       "status": 200,
-      "latency_ms": 284,
+      "latency_ms": 322,
       "success": true,
       "error": null,
       "title": "Larch 直播共創板：簡報、共創與練習",
@@ -3690,7 +3690,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=53c30eb6-bc5b-48bc-a5a7-a35f5da9ec6e",
       "status": 200,
-      "latency_ms": 448,
+      "latency_ms": 728,
       "success": true,
       "error": null,
       "title": "Larch 直播共創板：簡報、共創與練習",
@@ -3699,7 +3699,7 @@
     {
       "url": "https://larch.ink/play/market/b3892584-79fc-4c2a-97a2-7394b3df149e",
       "status": 200,
-      "latency_ms": 268,
+      "latency_ms": 473,
       "success": true,
       "error": null,
       "title": "咒泉．白帝城",
@@ -3708,7 +3708,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=b3892584-79fc-4c2a-97a2-7394b3df149e",
       "status": 200,
-      "latency_ms": 433,
+      "latency_ms": 740,
       "success": true,
       "error": null,
       "title": "咒泉．白帝城",
@@ -3717,7 +3717,7 @@
     {
       "url": "https://larch.ink/play/market/174eab77-c1cb-4d0c-b66c-4f1734317946",
       "status": 200,
-      "latency_ms": 237,
+      "latency_ms": 279,
       "success": true,
       "error": null,
       "title": "空白也有質地",
@@ -3726,7 +3726,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=174eab77-c1cb-4d0c-b66c-4f1734317946",
       "status": 200,
-      "latency_ms": 422,
+      "latency_ms": 742,
       "success": true,
       "error": null,
       "title": "空白也有質地",
@@ -3735,7 +3735,7 @@
     {
       "url": "https://larch.ink/play/market/1abe8522-06b6-4527-87ef-ab20eaf9c2af",
       "status": 200,
-      "latency_ms": 283,
+      "latency_ms": 336,
       "success": true,
       "error": null,
       "title": "還沒送到的信",
@@ -3744,7 +3744,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=1abe8522-06b6-4527-87ef-ab20eaf9c2af",
       "status": 200,
-      "latency_ms": 477,
+      "latency_ms": 467,
       "success": true,
       "error": null,
       "title": "還沒送到的信",
@@ -3753,7 +3753,7 @@
     {
       "url": "https://larch.ink/play/market/yaze/glitch-phone",
       "status": 200,
-      "latency_ms": 214,
+      "latency_ms": 264,
       "success": true,
       "error": null,
       "title": "格莉奇傳訊來",
@@ -3762,7 +3762,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=1c011641-e9c0-4559-977a-034f94039ce9",
       "status": 200,
-      "latency_ms": 434,
+      "latency_ms": 524,
       "success": true,
       "error": null,
       "title": "格莉奇傳訊來",
@@ -3771,7 +3771,7 @@
     {
       "url": "https://larch.ink/play/market/yaze/3gurl",
       "status": 200,
-      "latency_ms": 380,
+      "latency_ms": 489,
       "success": true,
       "error": null,
       "title": "咒泉．三結義",
@@ -3780,7 +3780,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=2375b478-10c0-4b52-8ff6-239e57162c64",
       "status": 200,
-      "latency_ms": 429,
+      "latency_ms": 461,
       "success": true,
       "error": null,
       "title": "咒泉．三結義",
@@ -3789,7 +3789,7 @@
     {
       "url": "https://larch.ink/play/market/yaze/glitch",
       "status": 200,
-      "latency_ms": 273,
+      "latency_ms": 385,
       "success": true,
       "error": null,
       "title": "格莉奇與黑洞先生",
@@ -3798,7 +3798,7 @@
     {
       "url": "https://larch.ink/market?section=games&game=a2a10427-7326-4a86-b806-c2476fc1c22a",
       "status": 200,
-      "latency_ms": 434,
+      "latency_ms": 565,
       "success": true,
       "error": null,
       "title": "格莉奇與黑洞先生",
