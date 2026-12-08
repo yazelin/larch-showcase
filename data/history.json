@@ -9888,5 +9888,219 @@
         "marketRank": 6
       }
     }
+  },
+  {
+    "date": "2026-12-08",
+    "timestamp": "2026-12-08T12:45:45.253629+00:00",
+    "total_views": 38332,
+    "total_plays": 2832,
+    "total_likes": 124,
+    "total_comments": 317,
+    "total_works": 29,
+    "works": {
+      "db9de0c0-42f2-4100-8924-ee0490468640": {
+        "views": 179,
+        "plays": 15,
+        "likes": 7,
+        "comments": 7,
+        "marketRank": 205
+      },
+      "66dcf6a2-13be-460b-9648-8482a8df085e": {
+        "views": 1086,
+        "plays": 92,
+        "likes": 7,
+        "comments": 44,
+        "marketRank": 44
+      },
+      "12cc23dc-9e1b-428b-9067-0c79d3d32071": {
+        "views": 1334,
+        "plays": 130,
+        "likes": 4,
+        "comments": 15,
+        "marketRank": 31
+      },
+      "f82f135a-5da0-4d2f-babb-be6478968b7e": {
+        "views": 3246,
+        "plays": 68,
+        "likes": 6,
+        "comments": 0,
+        "marketRank": 3
+      },
+      "f1c25453-da7a-4271-bcc8-49be86ca8f73": {
+        "views": 344,
+        "plays": 13,
+        "likes": 1,
+        "comments": 0,
+        "marketRank": 171
+      },
+      "184feb89-43e1-4a25-a237-8aa468e478f4": {
+        "views": 527,
+        "plays": 29,
+        "likes": 4,
+        "comments": 14,
+        "marketRank": 116
+      },
+      "26a2d0f4-cffe-44f3-a321-7801a45f4759": {
+        "views": 2946,
+        "plays": 60,
+        "likes": 2,
+        "comments": 0,
+        "marketRank": 5
+      },
+      "1074fd06-fda7-40c2-8c08-f432abf990b5": {
+        "views": 3734,
+        "plays": 235,
+        "likes": 8,
+        "comments": 11,
+        "marketRank": 2
+      },
+      "26ba689c-0fd2-4f6f-808c-67a1a4e2a988": {
+        "views": 991,
+        "plays": 56,
+        "likes": 6,
+        "comments": 9,
+        "marketRank": 49
+      },
+      "99ad6935-1c3f-4d4e-9ad5-ed054ff3baf7": {
+        "views": 1091,
+        "plays": 66,
+        "likes": 4,
+        "comments": 6,
+        "marketRank": 43
+      },
+      "84724c70-a48b-4174-b7db-45c0f9c39c8e": {
+        "views": 1491,
+        "plays": 167,
+        "likes": 5,
+        "comments": 20,
+        "marketRank": 20
+      },
+      "ff5c80f5-bfb4-4b57-93ac-2d0add057635": {
+        "views": 1259,
+        "plays": 57,
+        "likes": 3,
+        "comments": 5,
+        "marketRank": 35
+      },
+      "75bb2a1e-f6fe-4869-a977-4c08516761c2": {
+        "views": 463,
+        "plays": 64,
+        "likes": 2,
+        "comments": 15,
+        "marketRank": 137
+      },
+      "7bd0c3ed-7e72-476c-8d17-d4d0ed310bae": {
+        "views": 1429,
+        "plays": 66,
+        "likes": 4,
+        "comments": 19,
+        "marketRank": 24
+      },
+      "74fc7b5a-22ff-42e3-980b-5bdd3701bfff": {
+        "views": 932,
+        "plays": 55,
+        "likes": 4,
+        "comments": 12,
+        "marketRank": 55
+      },
+      "35e85c22-e262-4ad2-93ca-759f6d8c51f8": {
+        "views": 1289,
+        "plays": 86,
+        "likes": 3,
+        "comments": 8,
+        "marketRank": 32
+      },
+      "458c5e49-9746-41a9-b0a3-5eae2fb8d584": {
+        "views": 1463,
+        "plays": 141,
+        "likes": 4,
+        "comments": 31,
+        "marketRank": 22
+      },
+      "7a38860b-2864-4676-9a4e-cf464e7c03fe": {
+        "views": 551,
+        "plays": 39,
+        "likes": 3,
+        "comments": 5,
+        "marketRank": 108
+      },
+      "15cf12d3-1ad8-458b-91f6-1ed37136e811": {
+        "views": 2080,
+        "plays": 147,
+        "likes": 7,
+        "comments": 17,
+        "marketRank": 11
+      },
+      "123c83af-0788-4fe5-9cae-ea336d217c3c": {
+        "views": 1420,
+        "plays": 47,
+        "likes": 2,
+        "comments": 0,
+        "marketRank": 26
+      },
+      "55eee50f-bddc-4dd1-bad2-43eeec1c4168": {
+        "views": 1114,
+        "plays": 40,
+        "likes": 4,
+        "comments": 0,
+        "marketRank": 40
+      },
+      "18d113a5-8a47-4ebf-a3ab-9e5b0751766e": {
+        "views": 1339,
+        "plays": 53,
+        "likes": 2,
+        "comments": 12,
+        "marketRank": 30
+      },
+      "53c30eb6-bc5b-48bc-a5a7-a35f5da9ec6e": {
+        "views": 682,
+        "plays": 63,
+        "likes": 1,
+        "comments": 0,
+        "marketRank": 84
+      },
+      "b3892584-79fc-4c2a-97a2-7394b3df149e": {
+        "views": 1114,
+        "plays": 92,
+        "likes": 4,
+        "comments": 5,
+        "marketRank": 41
+      },
+      "174eab77-c1cb-4d0c-b66c-4f1734317946": {
+        "views": 446,
+        "plays": 43,
+        "likes": 6,
+        "comments": 5,
+        "marketRank": 147
+      },
+      "1abe8522-06b6-4527-87ef-ab20eaf9c2af": {
+        "views": 860,
+        "plays": 51,
+        "likes": 4,
+        "comments": 3,
+        "marketRank": 59
+      },
+      "1c011641-e9c0-4559-977a-034f94039ce9": {
+        "views": 555,
+        "plays": 71,
+        "likes": 5,
+        "comments": 8,
+        "marketRank": 105
+      },
+      "2375b478-10c0-4b52-8ff6-239e57162c64": {
+        "views": 1502,
+        "plays": 252,
+        "likes": 5,
+        "comments": 7,
+        "marketRank": 19
+      },
+      "a2a10427-7326-4a86-b806-c2476fc1c22a": {
+        "views": 2865,
+        "plays": 534,
+        "likes": 7,
+        "comments": 39,
+        "marketRank": 6
+      }
+    }
   }
 ]
